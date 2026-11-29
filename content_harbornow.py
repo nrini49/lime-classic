@@ -3,7 +3,7 @@ HARBORNOW_BODY = """
     <div class="wrap">
       <div class="kicker">Rosie &amp; Harbor Now &mdash; an archived explainer</div>
       <h1>Harbor Now</h1>
-      <p class="lede">This is Lime Classic's own static Harbor Now page &mdash; an archived look at how the daily market read and the account-behavior canon worked on the original site. <strong>It is not the live daily Harbor Now feature</strong> on the main Signals site; that is a separate, currently-updating page.</p>
+      <p class="lede">This is Lime Classic's own static Harbor Now page &mdash; an archived look at how the daily market read and the account-behavior canon worked on the original site. <strong>It is not the live daily Harbor Now</strong>. The current report is published on the main Lime Signalworks site at <a href="https://www.limesignalworks.com/harbor-now/">www.limesignalworks.com/harbor-now/</a>.</p>
     </div>
   </section>
 

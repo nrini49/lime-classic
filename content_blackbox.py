@@ -15,7 +15,7 @@ BLACKBOX_BODY = """
         <h3>What problem LIME solves</h3>
         <p>Most traders drown in charts and emotions; LIME forces a consistent process. It answers three plain questions: what is the market regime, is this symbol aligned with the current, and if yes, how big and where is the stop/exit.</p>
         <h3>What makes it different</h3>
-        <p>Multi-timeframe, rule-driven, auditable logs instead of gut feel. Built to be teachable: a one-page blueprint, clear states, and a testing plan investors can inspect.</p>
+        <p>Multi-timeframe, rule-driven, auditable logs instead of gut feel. Built to be teachable: a one-page blueprint and clear states investors can inspect.</p>
       </div>
     </div>
   </section>
@@ -52,24 +52,6 @@ BLACKBOX_BODY = """
 
   <section class="sec-plain">
     <div class="wrap">
-      <div class="sec-bar"><h2>Evidence and Testing Path</h2></div>
-      <div class="sec-body">
-        <p>Evidence and a plan, not faith. Testing runs in layers, each tied to a capital tier and a success bar:</p>
-        <h3>Layer 1 &mdash; Signals ($0)</h3>
-        <p>Tests whether the logic behaves: indicators &rarr; signals on historical data. Success bar: profit factor &ge; 1.5, no obvious bugs.</p>
-        <h3>Layer 2 &mdash; API ($0&ndash;$2k)</h3>
-        <p>Tests whether LIME can talk to the broker: signal &rarr; order requests, no fills. Success bar: 100% responses, no errors.</p>
-        <h3>Layer 3 &mdash; Execution ($2k&ndash;$5k)</h3>
-        <p>Tests whether real trades fire correctly: order types, slippage, latency. Success bar: greater than 98% fills, less than 1 second latency, no rejections.</p>
-        <h3>Layer 4 &mdash; Profitability ($5k+)</h3>
-        <p>Tests whether the full pipeline makes money, live. Success bar: positive expectancy across regimes.</p>
-        <p>Backtests (converting an indicator to a strategy on TradingView) prove the logic and catch repainting or coding mistakes at zero cost. The pipe from LIME to the broker is tested in a paper or demo environment before risking a dollar. Micro-trades (single-share tests) prove the broker does exactly what LIME asks, with metrics on fill rate and speed. Only after those pass does the question become: can this produce positive returns, and under what market regimes?</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec-plain">
-    <div class="wrap">
       <div class="sec-bar"><h2>How You Can Check Us</h2></div>
       <div class="sec-body">
         <p>&ldquo;Trust me&rdquo; is not the standard here &mdash; &ldquo;here's exactly how you can verify me&rdquo; is.</p>
@@ -78,11 +60,11 @@ BLACKBOX_BODY = """
         <h3>Trade logs</h3>
         <p>Every trade has a line: date/time, symbol, regime, signal, confidence, entry, stop, exit, and reason.</p>
         <h3>Backtest reports</h3>
-        <p>Strategy tester outputs: equity curves, drawdown, win rate, profit factor, Sharpe ratio, along with symbol and timeframe.</p>
+        <p>Reports include equity curves, drawdown, and the symbol and timeframe, so a reader can inspect the record.</p>
         <h3>Regime tagging</h3>
-        <p>Performance is broken out by market regime (bull, bear, choppy) so results can be shown as more than just a bull-market toy.</p>
+        <p>Reads are tagged by market regime (bull, bear, choppy) so a bull-market stretch is not treated as the whole story.</p>
         <h3>Independent replication</h3>
-        <p>Any TradingView user can load the scripts, run the same backtests, and confirm or challenge the results.</p>
+        <p>Any TradingView user can load the scripts, run the same backtests, and confirm or challenge the read.</p>
       </div>
     </div>
   </section>
@@ -118,10 +100,8 @@ BLACKBOX_BODY = """
       <div class="sec-bar"><h2>Reading the Dashboard, Step by Step</h2></div>
       <div class="sec-body">
         <p>The LIME dashboard is one full-market analysis system, walked in reverse order of the decision-making process:</p>
-        <h3>Step 5 &mdash; the final answer</h3>
+        <h3>Step 4 &mdash; the final answer</h3>
         <p>Lime 7 Stop Watcher III&trade;, with its Rank + Vote system showing CAND / AVOID / WATCH / HOLD &mdash; the clear action item at the end of the read.</p>
-        <h3>Step 4 &mdash; the context</h3>
-        <p>Lime Color Weather&trade;, showing market conditions such as &ldquo;bull cooling&rdquo; or &ldquo;strong bull rising&rdquo; &mdash; understanding whether the environment is favorable.</p>
         <h3>Step 3 &mdash; trend confirmation</h3>
         <p>Lime 3 Multi-Timeframe Trends, showing whether movements are consistent across timeframes.</p>
         <h3>Step 2 &mdash; the leaders</h3>

@@ -15,7 +15,7 @@ from content_stillskeptical import STILLSKEPTICAL_BODY
 from content_privacypolicy import PRIVACYPOLICY_BODY
 from content_termsofuse import TERMSOFUSE_BODY
 
-assert len(INDICATORS) == 12
+assert len(INDICATORS) == 11
 
 write_page(
     "index.html",
@@ -26,13 +26,13 @@ write_page(
 write_page(
     "technical-indicator-specs.html",
     "Technical Indicator Specs",
-    "All 12 Lime indicator formulas and output states, transcribed faithfully from the original Lime Signalworks specs.",
+    "All 11 Lime indicator formulas and output states, transcribed faithfully from the original Lime Signalworks specs.",
     INDICATORS_BODY,
 )
 write_page(
     "not-a-black-box.html",
     "Not a Black Box",
-    "The LIME Decision Blueprint, testing roadmap, and audit hooks that make LIME a transparent rules-based system, not a black box.",
+    "The LIME Decision Blueprint and audit hooks that make LIME a transparent rules-based system, not a black box.",
     BLACKBOX_BODY,
 )
 write_page(

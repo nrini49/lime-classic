@@ -16,7 +16,7 @@ SERVICES_BODY = """
           <li>One price: $3,300, paid over 18 months ($183.33 a month). After 18 payments, Keelwise is yours to keep.</li>
           <li>Cancel any time, no questions asked. If payments stop, Keelwise pauses until they resume.</li>
           <li>From month 19, maintenance of $330 a year covers software updates and the daily market report.</li>
-          <li>Start with a free 33-day evaluation on a paper account. Call or email us to arrange it.</li>
+          <li>Start with a free 33-day evaluation. Call or email us to arrange it.</li>
         </ul>
       </div>
     </div>

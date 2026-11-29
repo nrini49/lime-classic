@@ -34,12 +34,9 @@ INDICATORS = [
     ("Lime Weatherstrip", "WT",
      "Timeframe Alignment + Trend Direction + Persistence \u2212 Exhaustion \u2212 Risk",
      "Buy when the 1-day, 6-hour, and 3-hour flows align in the same direction, Trim when alignment starts to loosen, Exit when the strip turns mixed or breaks against the larger trend."),
-    ("Lime 7-color Weather Engine", "CT",
-     "Trend State + Breadth State + Momentum State \u2212 Exhaustion \u2212 Risk",
-     "Buy when the color engine shifts into favorable weather with strong trend and healthy internals, Trim when the weather remains positive but starts to deteriorate, Exit when the color state turns defensive and risk overtakes support."),
 ]
 
-assert len(INDICATORS) == 12, "must preserve exactly 12 indicators"
+assert len(INDICATORS) == 11, "must preserve exactly 11 indicators"
 
 
 def render_indicators_html():
@@ -103,7 +100,7 @@ INDICATORS_BODY = """
   <section class="sec-plain">
     <div class="wrap">
       <div class="sec-bar"><h2>Lime Signal Insights</h2></div>
-      <p class="sec-sub">Twelve indicators, each with its output states, its short formula, and its buy/trim/exit description.</p>
+      <p class="sec-sub">Eleven indicators, each with its output states, its short formula, and its buy/trim/exit description.</p>
       <div class="sec-body wide">
 __INDICATOR_BLOCKS__
       </div>

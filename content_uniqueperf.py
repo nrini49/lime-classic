@@ -20,9 +20,6 @@ UNIQUEPERF_BODY = """
     <div class="wrap">
       <div class="sec-bar"><h2>Top Pane Indicators</h2></div>
       <div class="sec-body wide">
-        <h3>Lime Color Weather&trade; &mdash; Market Weather Bands</h3>
-        <p><strong>Goal:</strong> Color Weather shows the current market &ldquo;weather&rdquo; so we know whether conditions favor buying, holding, or staying small. <strong>How and when:</strong> keep it on at all times and check it before any entry, exit, or position size decision so your actions match the current regime. <strong>Tip:</strong> trade boldly only in friendly weather; in storms, use your smallest size.</p>
-
         <h3>Lime 8 Filter Stack&trade; &mdash; Safety Gate</h3>
         <p><strong>Goal:</strong> Filter Stack combines several safety checks into a single pass/fail view so we do not enter shaky trades. <strong>How and when:</strong> look at it right before opening or adding to any position; act only when the stack is mostly supportive, and stand aside when it is mixed or negative. <strong>Tip:</strong> mixed signals mean instant wait mode &mdash; no trade beats a forced trade.</p>
 
@@ -48,9 +45,6 @@ UNIQUEPERF_BODY = """
         <h3>Date and Price Range (Mid Pane) &mdash; Wave Ruler</h3>
         <p><strong>Goal:</strong> gives a clean measure of the exhaustion wave being studied (how far, how long). <strong>How and when:</strong> wrap the exhaustion segment with the box so you can see &ldquo;this last push was X% over Y days&rdquo; and judge fatigue. <strong>Tip:</strong> tired waves often rhyme in size &mdash; shorter waves after giants signal caution.</p>
 
-        <h3>Lime Color Weather&trade; (mid) &mdash; Trunk Weather</h3>
-        <p><strong>Goal:</strong> here, Color Weather tells us whether exhaustion waves are forming with or against the larger trend. <strong>How and when:</strong> always keep it visible; treat tired readings in up-weather differently than tired readings in down-weather. <strong>Tip:</strong> tired in uptrends favors gentle trims; tired in downtrends favors full exits.</p>
-
         <h3>Lime 3 Ark&trade; &mdash; Position Ark</h3>
         <p><strong>Goal:</strong> Ark lays out a safe position plan for the current move &mdash; how big to be and how to carry it. <strong>How and when:</strong> consult Ark before committing size; use its guidance to choose initial size, add-zones, and when the trip is probably complete. <strong>Tip:</strong> let the Ark cap your ambition &mdash; size first, story second, always.</p>
 
@@ -67,9 +61,6 @@ UNIQUEPERF_BODY = """
     <div class="wrap">
       <div class="sec-bar"><h2>Lower Pane Indicators</h2></div>
       <div class="sec-body wide">
-        <h3>Lime Color Weather&trade; (lower) &mdash; Roots Weather</h3>
-        <p><strong>Goal:</strong> in the lower pane, Color Weather keeps the same regime story under all watchlists and rotation tools. <strong>How and when:</strong> leave it on; read leadership and rotation differently in good weather versus storms, and adjust aggressiveness accordingly. <strong>Tip:</strong> strong roots need friendly soil conditions &mdash; in bad soil, prune risk ruthlessly.</p>
-
         <h3>Lime Watch Session &mdash; Session Rhythm</h3>
         <p><strong>Goal:</strong> Watch Session shows which part of the trading day or week we are in and how that slice usually behaves. <strong>How and when:</strong> use intraday or across days to decide when to be most active, when to fade noise, and when to stand aside. <strong>Tip:</strong> trade your best hours, skip junk hours &mdash; quiet windows deserve smaller expectations.</p>
 
