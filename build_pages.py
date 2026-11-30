@@ -75,7 +75,7 @@ def header(active_file):
     <span class="sibling-label">Also from Lime Signalworks</span>
     <a href="https://signals.limesignalworks.com" target="_blank" rel="noopener">Signals (Main Site) &#8599;</a>
     <a href="https://leadership.limesignalworks.com" target="_blank" rel="noopener">Leadership &#8599;</a>
-    <a href="https://lime-enterprise-web.vercel.app" target="_blank" rel="noopener">Enterprise &#8599;</a>
+    <a href="https://www.limesignalworks.com" target="_blank" rel="noopener">Enterprise &#8599;</a>
   </div>
 </header>"""
 
@@ -93,7 +93,7 @@ FOOTER = """<footer>
       <p class="meta" aria-label="Other Lime Signalworks sites">
         <a href="https://signals.limesignalworks.com" target="_blank" rel="noopener">Lime Signalworks &mdash; Signals (Main Site) &#8599;</a> &nbsp;&middot;&nbsp;
         <a href="https://leadership.limesignalworks.com" target="_blank" rel="noopener">LIME Leadership &#8599;</a> &nbsp;&middot;&nbsp;
-        <a href="https://lime-enterprise-web.vercel.app" target="_blank" rel="noopener">LIME Enterprise &#8599;</a>
+        <a href="https://www.limesignalworks.com" target="_blank" rel="noopener">LIME Enterprise &#8599;</a>
       </p>
       <p class="copy">&copy; 2026 Lime Signalworks LLC. Loss prevention first. Always. &mdash; Lime Classic archive.</p>
     </div>
